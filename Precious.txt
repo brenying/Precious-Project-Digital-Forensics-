@@ -1,0 +1,74 @@
+3:12 PM 10/2/2025: I started looking at the precious.E01 file in Autopsy.
+
+3:29 PM 10/2/2025: I found flag number two and determined that Microsoft Windows XP Service Pack 2 is the OS installed. 
+
+3:36 PM 10/2/2025: After some closer examination, I found flag 1 and determined Frodo Baggins is the main Windows User.
+
+3:43 PM 10/2/2025: I found Flag #5 by checking the SYSTEM registry hive. The time zone is actually Mountain Standard Time.  (SYSTEM > Control Set 1 > Control > TimeZoneInformation)
+
+3:54 PM 10/2/2025: I found a USB drive that was attached and found Flag 4. Make: SanDisk Corp. Model: SDCZ2 Cruzer Mini Flash Drive (thin) Serial Number: SNDK4DD9B41B83E01506
+
+4:08 PM 10/2/2025: I stopped looking at the image for now.
+
+4:20 PM 10/3/2025: I reopened the file in Autopsy to continue my investigation.
+
+4:24 PM 10/3/2025: I found the fifth flag and determined the user likes Lord of the Rings because of multiple searches related to that.
+
+4:41 PM 10/3/2025: Sixth Flag found, see image.
+
+4:47 PM 10/3/2025: I found that MyBuddies.doc was recently opened.
+
+4:58 PM 10/3/2025: I found the eighth flag - Baggifrodo@aol.com
+
+5:03 PM 10/3/2025: I captured flag nine - 3 images of The Lord of the Rings
+
+5:10 PM 10/3/2025: I closed Autopsy for now.
+
+7:31 PM 10/4/2025: At this time, I reopened the Autopsy case to continue my examination.
+
+7:38 PM 10/4/2025: I found the tenth flag by finding three installed programs.
+
+8:18 PM 10/4/2025: I finished my investigation for now.
+
+6:42 PM 10/5/2025: I started my investigation again.
+
+6:51 PM 10/5/2025: I found a deleted .jpg file and recovered it - Flag 12.
+
+7:03 PM 10/5/2025: Flag 13 - a deleted file was found of someone named Earl (in his 30s) talking romantically with a girl named Gracie (who is in high school).
+
+7:40 PM 10/5/2025: I wrapped up my investigation for now.
+
+7:06 PM 10/7/2025: I started my investigation back up.
+
+7:14 PM 10/7/2025: I found the 11th flag. - In Event Viewer and determined the last shutdown was 1/6/2005 at 5:39.13 PM
+
+7:29 PM 10/7/2025: I found flag 14. - In Windows>system32>spool>printers
+
+7:59 PM 10/7/2025: I found flag 15 (first and second images are of media player software) (third is all the results of music keyword search).
+
+8:05 PM 10/7/2025: I closed all programs and wrapped up my investigation.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
